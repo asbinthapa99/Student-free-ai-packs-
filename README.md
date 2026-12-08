@@ -81,6 +81,7 @@
 | [Apple Developer Program](https://developer.apple.com/) | 🟢 **Fee Waiver** | Publish apps to the App Store; access beta OS releases, TestFlight, and advanced debugging tools | Enrolled via educational institution | [→ Apply](https://developer.apple.com/) |
 | [Namecheap](https://education.github.com/pack) | 🟢 **FREE Domain** | Free `.me` domain registration for one year plus a free SSL certificate — great for portfolios | GitHub Student Pack | [→ Claim](https://education.github.com/pack) |
 | [DigitalOcean](https://education.github.com/pack) | 🟣 **FREE Credits** | Developer-friendly cloud platform: VMs, Kubernetes, managed databases, and object storage | GitHub Student Pack | [→ Claim](https://education.github.com/pack) |
+| [Liite](https://liite.co/education) | 🟡 **60% OFF yearly** | Link-in-bio pages and small websites from blocks, plus hosting for uploaded HTML, zip or PDF files, short links and QR codes | School email verification (students and educators) | [→ Claim](https://liite.co/education) |
 
 ---
 
@@ -210,6 +211,7 @@
 | [DataCamp Premium](https://www.datacamp.com/pricing) | 50% OFF → ~$12.50/month | [datacamp.com/pricing](https://www.datacamp.com/pricing) |
 | [Sketch](https://www.sketch.com/store/edu/) | 50% OFF → ~$6/month | [sketch.com/store/edu](https://www.sketch.com/store/edu/) |
 | [Airtable Pro](https://airtable.com/pricing) | 50% OFF → ~$10/month | [airtable.com/pricing](https://airtable.com/pricing) |
+| [Liite](https://liite.co/education) | 60% OFF yearly → $28.80/year (Pro) | [liite.co/education](https://liite.co/education) |
 
 ### ☁️ Cloud Credits
 
