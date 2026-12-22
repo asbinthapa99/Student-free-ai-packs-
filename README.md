@@ -132,6 +132,7 @@
 | [Swift Playgrounds](https://developer.apple.com/swift-playgrounds/) | 🟢 **FREE** | Learn Swift programming interactively on iPad or Mac — build real apps as you complete lessons | Apple ID only | [→ Download](https://developer.apple.com/swift-playgrounds/) |
 | [Scrimba Pro](https://education.github.com/pack) | 🟢 **FREE 1 Month** | Interactive coding screencasts where you can edit the instructor's code live inside your browser | GitHub Student Pack | [→ Claim](https://education.github.com/pack) |
 | [LinkedIn Learning](https://www.linkedin.com/learning/) | 🟢 **FREE** | 5,000+ professional courses on business, tech, and creative skills — many universities provide access free | University partnership or employer licence | [→ Access](https://www.linkedin.com/learning/) |
+| [Nail Excel Pro](https://nailexcel.com/free-excel-course-for-students) | 🟢 **FREE 12 Months** | Practice Excel formulas and accounting with short interactive exercises in the browser | School email | [→ Claim](https://nailexcel.com/free-excel-course-for-students) |
 
 ---
 
